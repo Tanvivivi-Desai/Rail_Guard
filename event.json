@@ -1,0 +1,9 @@
+{
+  "prediction_id": "FOG_WINDOWS_001",
+  "train_number": "12002",
+  "from_station": "Delhi",
+  "to_station": "Kanpur",
+  "predicted_delay": 12,
+  "risk": "LOW",
+  "prediction_type": "WINDOWS_INTEGRATION_TEST"
+}

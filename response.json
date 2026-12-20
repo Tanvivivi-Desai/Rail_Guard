@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"Prediction stored successfully\", \"prediction_id\": \"FOG_WINDOWS_001\", \"risk\": \"LOW\", \"notification\": \"No alert required\"}"}
